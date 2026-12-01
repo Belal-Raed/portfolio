@@ -10,8 +10,8 @@ const { isDark, toggleTheme } = useTheme()
 const open = ref(false)
 
 const links = [
-  { id: '#services', label: ui.nav.services },
   { id: '#work', label: ui.nav.work },
+  { id: '#services', label: ui.nav.services },
   { id: '#about', label: ui.nav.about },
   { id: '#contact', label: ui.nav.contact },
 ]
