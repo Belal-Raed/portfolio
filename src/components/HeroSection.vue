@@ -9,7 +9,7 @@ const { t } = useI18n()
 
 <template>
   <section id="top" class="container-page pt-10 pb-14 md:pt-20 md:pb-24">
-    <div class="grid items-end gap-10 md:grid-cols-[1.6fr_1fr] md:gap-14">
+    <div class="grid items-center gap-10 md:grid-cols-[1.6fr_1fr] md:gap-14">
       <div>
         <p class="text-muted">{{ t(ui.hero.intro) }}</p>
 

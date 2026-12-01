@@ -119,6 +119,14 @@ html.lenis,
 html.lenis body {
   height: auto;
 }
+
+/* Hide the browser scrollbar; the page still scrolls normally. */
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
 .lenis.lenis-smooth {
   scroll-behavior: auto !important;
 }

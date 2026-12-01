@@ -20,13 +20,10 @@ export const ui = {
 
   hero: {
     intro: l('Belal Raed · Laravel Backend Developer · Gaza', 'بلال رائد · مطوّر باك-إند (Laravel) · غزة'),
-    title: l(
-      'I build WhatsApp ordering, AI agents and management systems that businesses use every day.',
-      'أبني أنظمة طلبات عبر واتساب، ووكلاء ذكاء اصطناعي، وأنظمة إدارة تستخدمها الشركات كل يوم.',
-    ),
+    title: l('I build systems that businesses run on.', 'أبني أنظمة تعمل عليها الشركات.'),
     subtitle: l(
-      'Laravel developer since 2022 and co-founder of ROOT. I design the database, build the APIs, queues and real-time features, and connect it all to WhatsApp and AI.',
-      'أعمل بـ Laravel منذ 2022، وأنا شريك مؤسس في ROOT. أصمّم قاعدة البيانات، وأبني الـ APIs والمهام الخلفية والميزات اللحظية، وأربطها بواتساب والذكاء الاصطناعي.',
+      'Laravel developer since 2022 and co-founder of ROOT. From database to APIs to WhatsApp and AI.',
+      'أعمل بـ Laravel منذ 2022، وأنا شريك مؤسس في ROOT. من قاعدة البيانات إلى الـ APIs وربطها بواتساب والذكاء الاصطناعي.',
     ),
     available: l('Available for remote work and freelance projects.', 'متاح للعمل عن بُعد وللمشاريع الحرة.'),
     primary: l('See my work', 'شاهد أعمالي'),
