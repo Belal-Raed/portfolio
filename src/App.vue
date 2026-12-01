@@ -17,8 +17,8 @@ onMounted(startSmoothScroll)
   <SiteHeader />
   <main class="root-line">
     <HeroSection />
-    <ServicesSection />
     <ProjectsSection />
+    <ServicesSection />
     <ProcessSection />
     <AboutSection />
     <ContactSection />

@@ -7,7 +7,7 @@ export const services: { icon: IconName; title: Localized; body: Localized }[] =
     title: { en: 'WhatsApp & AI ordering', ar: 'طلبات واتساب بالذكاء الاصطناعي' },
     body: {
       en: 'Your customers order through WhatsApp, Instagram or Messenger. An AI assistant takes the order, confirms it and sends it to your dashboard.',
-      ar: 'عملاءك بيطلبوا عبر واتساب أو إنستغرام أو ماسنجر، ومساعد ذكي بيستلم الطلب وبيأكده وبيبعته على لوحة التحكم.',
+      ar: 'يطلب عملاؤك عبر واتساب أو إنستغرام أو ماسنجر، فيستلم مساعد ذكي الطلب ويؤكده ويرسله إلى لوحة التحكم.',
     },
   },
   {
@@ -15,15 +15,15 @@ export const services: { icon: IconName; title: Localized; body: Localized }[] =
     title: { en: 'Business management systems', ar: 'أنظمة إدارة للشركات' },
     body: {
       en: 'Clinics, schools, restaurants, multi-branch companies — one system to run everything, fully in Arabic.',
-      ar: 'عيادات، مدارس، مطاعم، شركات بفروع كثيرة. نظام واحد بيدير كل إشي، وعربي بالكامل.',
+      ar: 'عيادات ومدارس ومطاعم وشركات متعددة الفروع: نظام واحد يدير كل شيء، وبالعربية بالكامل.',
     },
   },
   {
     icon: 'bolt',
-    title: { en: 'Automation & integrations', ar: 'أتمتة وربط أنظمة' },
+    title: { en: 'Automation & integrations', ar: 'أتمتة وربط الأنظمة' },
     body: {
       en: 'Connect your tools, messaging and AI so repetitive work happens on its own.',
-      ar: 'بربطلك أدواتك والرسائل والذكاء الاصطناعي، عشان الشغل المتكرر يصير لحاله.',
+      ar: 'أربط أدواتك والرسائل والذكاء الاصطناعي، ليُنجَز العمل المتكرر تلقائياً.',
     },
   },
   {
@@ -31,38 +31,38 @@ export const services: { icon: IconName; title: Localized; body: Localized }[] =
     title: { en: 'Support & new features', ar: 'دعم وتطوير مستمر' },
     body: {
       en: 'Already have a system? I fix problems, add features and improve it.',
-      ar: 'عندك نظام جاهز؟ بصلّح المشاكل، وبضيف ميزات، وبحسّنه.',
+      ar: 'لديك نظام قائم؟ أصلح مشاكله، وأضيف ميزات جديدة، وأحسّنه.',
     },
   },
 ]
 
 export const process: { title: Localized; body: Localized }[] = [
   {
-    title: { en: 'We talk', ar: 'منحكي' },
+    title: { en: 'We talk', ar: 'نتحدث' },
     body: {
       en: 'You tell me about your business and the problem. I listen and ask the right questions.',
-      ar: 'بتحكيلي عن شغلك والمشكلة، وأنا بسمع وبسأل الأسئلة الصح.',
+      ar: 'تحدثني عن عملك والمشكلة، وأنا أستمع وأطرح الأسئلة الصحيحة.',
     },
   },
   {
-    title: { en: 'I plan it', ar: 'بخطط' },
+    title: { en: 'I plan it', ar: 'أخطط' },
     body: {
       en: 'A clear plan: what we build, how it works, and when it’s ready.',
-      ar: 'خطة واضحة: شو رح نبني، وكيف رح يشتغل، وإيمتى بيكون جاهز.',
+      ar: 'خطة واضحة: ماذا سنبني، وكيف سيعمل، ومتى سيكون جاهزاً.',
     },
   },
   {
-    title: { en: 'I build it', ar: 'ببني' },
+    title: { en: 'I build it', ar: 'أبني' },
     body: {
       en: 'You see progress along the way and give feedback before anything is final.',
-      ar: 'بتشوف الشغل وهو ماشي، وبتعطي رأيك قبل ما أي إشي يصير نهائي.',
+      ar: 'تتابع العمل أثناء تنفيذه، وتبدي رأيك قبل أن يصبح أي شيء نهائياً.',
     },
   },
   {
     title: { en: 'Launch & support', ar: 'إطلاق ودعم' },
     body: {
       en: 'We go live together, and I keep it running smoothly after launch.',
-      ar: 'منطلق مع بعض، وبضل متابع عشان يضل كل إشي شغّال تمام.',
+      ar: 'نطلق النظام معاً، وأبقى متابعاً ليستمر كل شيء في العمل بسلاسة.',
     },
   },
 ]

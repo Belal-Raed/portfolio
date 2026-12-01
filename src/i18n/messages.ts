@@ -19,47 +19,48 @@ export const ui = {
   },
 
   hero: {
-    intro: l('Belal Raed — software developer, Gaza', 'بلال رائد — مطوّر برمجيات، غزة'),
+    intro: l('Belal Raed · Laravel Backend Developer · Gaza', 'بلال رائد · مطوّر باك-إند (Laravel) · غزة'),
     title: l(
-      'I build the software that runs clinics, schools and restaurants.',
-      'أبني البرامج اللي بتشغّل العيادات والمدارس والمطاعم.',
+      'I build WhatsApp ordering, AI agents and management systems that businesses use every day.',
+      'أبني أنظمة طلبات عبر واتساب، ووكلاء ذكاء اصطناعي، وأنظمة إدارة تستخدمها الشركات كل يوم.',
     ),
     subtitle: l(
-      "Since 2022 I've been building WhatsApp ordering, management systems and the AI that ties them together — mostly for businesses that work in Arabic. I'm also a co-founder of ROOT.",
-      'من 2022 وأنا ببني أنظمة طلبات على الواتساب، وأنظمة إدارة، والذكاء الاصطناعي اللي بيربطهم ببعض، وأغلبها لشركات شغلها بالعربي. وأنا كمان شريك مؤسس في ROOT.',
+      'Laravel developer since 2022 and co-founder of ROOT. I design the database, build the APIs, queues and real-time features, and connect it all to WhatsApp and AI.',
+      'أعمل بـ Laravel منذ 2022، وأنا شريك مؤسس في ROOT. أصمّم قاعدة البيانات، وأبني الـ APIs والمهام الخلفية والميزات اللحظية، وأربطها بواتساب والذكاء الاصطناعي.',
     ),
-    primary: l('Get in touch', 'تواصل معي'),
-    secondary: l('WhatsApp', 'واتساب'),
+    available: l('Available for remote work and freelance projects.', 'متاح للعمل عن بُعد وللمشاريع الحرة.'),
+    primary: l('See my work', 'شاهد أعمالي'),
+    cv: l('Download CV', 'تحميل السيرة الذاتية'),
     photoAlt: l('Belal Raed', 'بلال رائد'),
   },
 
   services: {
-    title: l('What I work on', 'شو بشتغل'),
+    title: l('What I work on', 'ما أعمل عليه'),
   },
 
   work: {
     title: l('Projects', 'المشاريع'),
     subtitle: l(
-      "Some of the systems I've built that are in use today.",
-      'بعض الأنظمة اللي بنيتها وشغّالة اليوم.',
+      'Real systems used by real businesses — not mockups.',
+      'أنظمة حقيقية تستخدمها شركات حقيقية، وليست مجرد تصاميم.',
     ),
     live: l('In use', 'قيد الاستخدام'),
     ready: l('Ready to launch', 'جاهز للإطلاق'),
   },
 
   process: {
-    title: l('How a project goes', 'كيف بيمشي المشروع'),
+    title: l('How a project goes', 'كيف يسير المشروع'),
   },
 
   about: {
     title: l('About', 'عنّي'),
     body1: l(
       "I'm a software developer from Gaza. I've been building business systems with Laravel since 2022, and I co-founded ROOT, where we make Arabic-first software for companies across the Middle East and North Africa.",
-      'أنا مطوّر برمجيات من غزة. ببني أنظمة للشركات بـ Laravel من 2022، وشاركت في تأسيس ROOT، وهناك بنعمل برامج عربية أولاً لشركات بالشرق الأوسط وشمال أفريقيا.',
+      'أنا مطوّر برمجيات من غزة. أبني أنظمة للشركات بـ Laravel منذ 2022، وشاركت في تأسيس ROOT، حيث نصنع برامج عربية أولاً لشركات في الشرق الأوسط وشمال أفريقيا.',
     ),
     body2: l(
       'I usually handle a project from the first conversation through to launch, and I keep maintaining it afterwards.',
-      'عادةً بمسك المشروع من أول حديث لحد الإطلاق، وبضل أتابعه وأطوّره بعدها.',
+      'عادةً أتولّى المشروع من أول حديث حتى الإطلاق، وأواصل متابعته وتطويره بعد ذلك.',
     ),
     journey: l('Experience', 'الخبرة'),
     present: l('Present', 'الآن'),
@@ -73,25 +74,25 @@ export const ui = {
   },
 
   contact: {
-    title: l("Let's talk about your project", 'خلّينا نحكي عن مشروعك'),
+    title: l("Let's talk about your project", 'لنتحدث عن مشروعك'),
     subtitle: l(
       'Message me on WhatsApp or send an email, and tell me a bit about what you need.',
-      'راسلني على الواتساب أو ابعتلي إيميل، واحكيلي شوي عن اللي بتحتاجه.',
+      'راسلني عبر واتساب أو البريد الإلكتروني، وأخبرني باختصار عمّا تحتاجه.',
     ),
     whatsapp: l('WhatsApp', 'واتساب'),
-    email: l('Email', 'الإيميل'),
+    email: l('Email', 'البريد الإلكتروني'),
     name: l('Your name', 'اسمك'),
-    contactField: l('Email or phone', 'الإيميل أو رقم الهاتف'),
-    message: l('What do you need?', 'شو بتحتاج؟'),
+    contactField: l('Email or phone', 'البريد الإلكتروني أو رقم الهاتف'),
+    message: l('What do you need?', 'ماذا تحتاج؟'),
     messagePh: l('e.g. A WhatsApp ordering system for my restaurant', 'مثلاً: نظام طلبات واتساب لمطعمي'),
-    send: l('Send by email', 'أرسل بالإيميل'),
-    sendWa: l('Send on WhatsApp', 'أرسل على الواتساب'),
+    send: l('Send by email', 'أرسل بالبريد الإلكتروني'),
+    sendWa: l('Send on WhatsApp', 'أرسل عبر واتساب'),
     sending: l('Sending…', 'جارٍ الإرسال…'),
-    ok: l("Thanks, your message arrived. I'll get back to you soon.", 'شكراً، وصلتني رسالتك وبرد عليك قريباً.'),
+    ok: l("Thanks, your message arrived. I'll get back to you soon.", 'شكراً، وصلتني رسالتك وسأرد عليك قريباً.'),
     mailOpened: l('Opening your email app with the message ready…', 'جارٍ فتح تطبيق البريد والرسالة جاهزة…'),
-    failed: l("Couldn't send right now — please try WhatsApp.", 'ما زبط الإرسال هلأ، جرّب الواتساب لو سمحت.'),
-    required: l('Please fill in your name and message.', 'عبّي اسمك والرسالة لو سمحت.'),
-    badContact: l('Please add a valid email or phone number.', 'أضف إيميل أو رقم هاتف صحيح لو سمحت.'),
+    failed: l("Couldn't send right now — please try WhatsApp.", 'تعذّر الإرسال الآن، يرجى المحاولة عبر واتساب.'),
+    required: l('Please fill in your name and message.', 'يرجى كتابة اسمك ورسالتك.'),
+    badContact: l('Please add a valid email or phone number.', 'يرجى إدخال بريد إلكتروني أو رقم هاتف صحيح.'),
   },
 
   footer: {
